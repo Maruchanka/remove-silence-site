@@ -31,3 +31,12 @@ footer{text-align:center;color:#6b7280;font-size:14px}
 @media (max-width:720px){.steps ol{grid-template-columns:1fr}h1{font-size:28px}}
 .shot{display:block;width:100%;border-radius:14px;margin-top:6px}
 .cta{margin-top:22px}
+/* steps: same-height picture area so the captions line up; the toolbars sit centred against the menu card */
+.row{white-space:nowrap}
+.row .name{overflow:hidden;text-overflow:ellipsis}
+.steps p{margin:14px 0 0}
+@media (min-width:721px){
+  .steps li{display:grid;grid-template-rows:98px auto}
+  .steps li>.bar{align-self:center}
+  .steps li:has(>.bar)::before{top:17px}
+}
