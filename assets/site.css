@@ -30,3 +30,4 @@ img.ico{width:32px;height:32px;padding:6px}
 footer{text-align:center;color:#6b7280;font-size:14px}
 @media (max-width:720px){.steps ol{grid-template-columns:1fr}h1{font-size:28px}}
 .shot{display:block;width:100%;border-radius:14px;margin-top:6px}
+.cta{margin-top:22px}
