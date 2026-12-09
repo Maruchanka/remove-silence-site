@@ -1,0 +1,7 @@
+/* website-only additions (tools/make_web.mjs) */
+.top .brand { color: inherit; text-decoration: none; }
+.top-right { display: flex; align-items: center; gap: 14px; }
+.web-cta { text-decoration: none; white-space: nowrap; }
+.web-foot { text-align: center; color: var(--muted); font-size: 13px; padding: 24px 16px 32px; }
+.web-foot a { color: inherit; }
+@media (max-width: 720px) { .top .tag { display: none; } }
