@@ -21,8 +21,6 @@ img.ico{width:32px;height:32px;padding:6px}
 .row .pin{margin-left:auto;width:30px;height:30px;display:grid;place-items:center;border-radius:50%}
 .row.dim{color:#9aa3ad}
 .sq{width:16px;height:16px;border-radius:4px;background:#d6dbe1}
-.try{text-align:center}
-.try p{color:#4b5563;margin:0 0 18px}
 .btn{display:inline-block;background:#5b4cf0;color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:12px}
 .btn:hover{background:#4a3bd6}
 .what ul{margin:0;padding-left:20px}
@@ -40,3 +38,5 @@ footer{text-align:center;color:#6b7280;font-size:14px}
   .steps li>.bar{align-self:center}
   .steps li:has(>.bar)::before{top:17px}
 }
+.btn.ghost{background:#fff;color:#5b4cf0;border:2px solid #5b4cf0;padding:10px 20px}
+.btn.ghost:hover{background:#ecebff}
